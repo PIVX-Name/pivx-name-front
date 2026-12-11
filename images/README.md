@@ -5,7 +5,7 @@ apart. Regenerate after editing either source — the PNGs are build output, not
 
 | Source | Used for |
 |:---|:---|
-| `../favicon.svg` | the full brand mark: shield + DNS-node overlay |
+| `favicon.svg` | the full brand mark: shield + DNS-node overlay, the shield centred on the tile |
 | `favicon-small.svg` | 16px and 32px only — same shield, overlay dropped and shield enlarged, because at 16px the overlay is ~5px across and reads as noise |
 | `og-image.svg` | the 1200x630 social card |
 
@@ -20,9 +20,9 @@ The SVG lives only at `images/favicon.svg`, which is what both `index.html` and
 cd ..                      # repository root
 
 # full mark
-inkscape favicon.svg -w 180 -h 180 -o images/apple-touch-icon.png
-inkscape favicon.svg -w 192 -h 192 -o images/android-chrome-192x192.png
-inkscape favicon.svg -w 512 -h 512 -o images/android-chrome-512x512.png
+inkscape images/favicon.svg -w 180 -h 180 -o images/apple-touch-icon.png
+inkscape images/favicon.svg -w 192 -h 192 -o images/android-chrome-192x192.png
+inkscape images/favicon.svg -w 512 -h 512 -o images/android-chrome-512x512.png
 
 # simplified mark for the small sizes
 inkscape images/favicon-small.svg -w 16 -h 16 -o images/favicon-16x16.png
@@ -32,7 +32,7 @@ inkscape images/favicon-small.svg -w 32 -h 32 -o images/favicon-32x32.png
 D=$(mktemp -d)
 inkscape images/favicon-small.svg -w 16 -h 16 -o $D/i16.png
 inkscape images/favicon-small.svg -w 32 -h 32 -o $D/i32.png
-inkscape favicon.svg -w 48 -h 48 -o $D/i48.png
+inkscape images/favicon.svg -w 48 -h 48 -o $D/i48.png
 convert $D/i16.png $D/i32.png $D/i48.png favicon.ico && rm -rf $D
 
 # social card
