@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "Veb tətbiq",
+        "explorer": "Kəşfiyyatçı",
         "docs": "Sənədlər",
         "security": "Təhlükəsizlik",
         "indexer": "İndeksləyici işə sal",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "Ad qeydiyyatı",
         "cta_verify": "Bunu necə yoxlayarsınız",
+        "explorer": "Bütün adlara Kəşfiyyatçıda baxın →",
         "eyebrow": "PIVX əsas şəbəkəsində işləyir",
         "fact_custody": "Açarlarınızın saxlanması <b>yoxdur</b>",
         "fact_prereg": "Ön qeydiyyat <b>yoxdur</b>",

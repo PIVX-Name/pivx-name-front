@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "Aplicación web",
+        "explorer": "Explorador",
         "docs": "Documentación",
         "security": "Seguridad",
         "indexer": "Ejecutar un indexador",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "Registrar un nombre",
         "cta_verify": "Cómo puedes verificarlo",
+        "explorer": "Ver todos los nombres en el Explorador →",
         "eyebrow": "En marcha en la mainnet de PIVX",
         "fact_custody": "<b>Sin</b> custodia de tus claves",
         "fact_prereg": "<b>Sin</b> registro previo",

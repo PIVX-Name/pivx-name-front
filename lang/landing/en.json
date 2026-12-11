@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "Web app",
+        "explorer": "Explorer",
         "docs": "Documentation",
         "security": "Security",
         "indexer": "Run an indexer",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "Register a name",
         "cta_verify": "How you can verify it",
+        "explorer": "Browse every name in the Explorer →",
         "eyebrow": "Live on PIVX mainnet",
         "fact_custody": "<b>No</b> custody of your keys",
         "fact_prereg": "<b>No</b> pre-registration",

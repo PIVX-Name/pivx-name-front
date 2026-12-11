@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "웹 앱",
+        "explorer": "익스플로러",
         "docs": "문서",
         "security": "보안",
         "indexer": "인덱서 실행하기",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "이름 등록하기",
         "cta_verify": "직접 검증하는 방법",
+        "explorer": "익스플로러에서 모든 이름 보기 →",
         "eyebrow": "PIVX 메인넷에서 운영 중",
         "fact_custody": "키 보관 <b>없음</b>",
         "fact_prereg": "사전 등록 <b>없음</b>",

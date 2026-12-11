@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "网页应用",
+        "explorer": "名称浏览器",
         "docs": "文档",
         "security": "安全",
         "indexer": "运行索引节点",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "注册一个名字",
         "cta_verify": "你如何自行验证",
+        "explorer": "在名称浏览器中查看所有名字 →",
         "eyebrow": "已在 PIVX 主网运行",
         "fact_custody": "<b>不</b>托管你的密钥",
         "fact_prereg": "<b>没有</b>预注册",

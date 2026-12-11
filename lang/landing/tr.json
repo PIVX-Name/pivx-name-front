@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "Web uygulaması",
+        "explorer": "Gezgin",
         "docs": "Belgeler",
         "security": "Güvenlik",
         "indexer": "İndeksleyici çalıştır",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "İsim kaydet",
         "cta_verify": "Nasıl doğrularsınız",
+        "explorer": "Tüm isimlere Gezgin'de göz atın →",
         "eyebrow": "PIVX ana ağında yayında",
         "fact_custody": "Anahtarlarınızın saklanması <b>yok</b>",
         "fact_prereg": "Ön kayıt <b>yok</b>",

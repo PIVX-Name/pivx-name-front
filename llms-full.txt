@@ -96,6 +96,7 @@ In PIVX in the app, and as integer satoshis (1 PIVX = 100,000,000 satoshis) in t
 - Website: https://pivx.name/
 - App: https://pivx.name/app
 - Documentation: https://docs.pivx.name/
+- Explorer (every name and change of the registry, each name's proof checked in the browser): https://explorer.pivx.name/
 - How to verify the app: https://pivx.name/security.html
 - Source code: https://github.com/PIVX-Name
 - Short index for language models: https://pivx.name/llms.txt

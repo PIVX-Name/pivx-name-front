@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "Ứng dụng web",
+        "explorer": "Trình khám phá",
         "docs": "Tài liệu",
         "security": "Bảo mật",
         "indexer": "Chạy một indexer",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "Đăng ký một tên",
         "cta_verify": "Cách bạn tự kiểm chứng",
+        "explorer": "Xem mọi tên trong Trình khám phá →",
         "eyebrow": "Đang chạy trên mainnet PIVX",
         "fact_custody": "<b>Không</b> giữ khóa của bạn",
         "fact_prereg": "<b>Không</b> đăng ký trước",

@@ -200,6 +200,7 @@ code { font-family: var(--mono); }
 .hl { color: var(--accent); }
 .lede { font-size: 1.09rem; color: var(--muted); max-width: 54ch; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 0; }
+.hero-explore { margin: 16px 0 0; font-size: .95rem; }
 .hero-facts {
   display: flex; flex-wrap: wrap; gap: 10px 26px; list-style: none;
   margin: 28px 0 0; padding: 0; font-size: .92rem; color: var(--muted);

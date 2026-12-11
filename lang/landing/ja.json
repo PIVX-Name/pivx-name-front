@@ -43,6 +43,7 @@
     },
     "footer": {
         "app": "ウェブアプリ",
+        "explorer": "エクスプローラー",
         "docs": "ドキュメント",
         "security": "セキュリティ",
         "indexer": "インデクサーを動かす",
@@ -67,6 +68,7 @@
     "hero": {
         "cta_register": "名前を登録する",
         "cta_verify": "検証のしかた",
+        "explorer": "エクスプローラーですべての名前を見る →",
         "eyebrow": "PIVX メインネットで稼働中",
         "fact_custody": "鍵の預かり<b>なし</b>",
         "fact_prereg": "事前登録<b>なし</b>",
