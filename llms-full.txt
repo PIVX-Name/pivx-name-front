@@ -69,7 +69,7 @@ Prices are shown in PIVX. The registrar's API carries amounts as integers in sat
 
 ## Languages
 
-The app is available in 13 languages: English (en), Russian (ru), Ukrainian (uk), Belarusian (be), German (de), Spanish (es), Portuguese (pt), Turkish (tr), Azerbaijani (az), Japanese (ja), Korean (ko), Chinese (zh) and Vietnamese (vi).
+The app is available in 15 languages: English (en), Russian (ru), Ukrainian (uk), Belarusian (be), German (de), Spanish (es), Portuguese (pt), Turkish (tr), Azerbaijani (az), Japanese (ja), Korean (ko), Chinese (zh), Vietnamese (vi), Arabic (ar) and Persian (fa); in Arabic and Persian the pages read right to left.
 
 ## FAQ
 
